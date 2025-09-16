@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+kaggle
+torch
+torchvision
+torchaudio
+transformers
+datasets
+tokenizers
+tensorflow
+streamlit
+sentencepiece
+joblib
